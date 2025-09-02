@@ -1,0 +1,42 @@
+/ هذا هو المشروع الكامل بصيغة جاهزة للرفع على Vercel
+
+// هيحتوي على:
+// 1. الصفحة الرئيسية مع عرض كل الوحدات
+// 2. صفحة تفاصيل لكل وحدة
+// 3. لوحة تحكم لإضافة وحذف الوحدات
+// 4. بيانات مخزنة في ملف JSON
+
+// ملف JSON (data/properties.json)
+export const properties = [
+  {
+    id: 1,
+    name: "شقة 120م",
+    location: "الساحل",
+    area: 120,
+    priceNumber: 4100000,
+    images: ["/images/apartment1.jpg", "/images/apartment1-2.jpg", "/images/apartment1-3.jpg"],
+    floor: "الدور الرابع",
+    delivery: "استلام فوري",
+    price: "4,100,000 ج.م",
+    details: "شقة 120 متر مربع مع 2 غرف نوم و 2 حمام، ريسبشن واسع ومطبخ مفتوح."
+  },
+  {
+    id: 2,
+    name: "فيلا ستاند الون",
+    location: "الإسكندرية",
+    area: 350,
+    priceNumber: 12000000,
+    images: ["/images/villa1.jpg", "/images/villa1-2.jpg", "/images/villa1-3.jpg"],
+    floor: "-",
+    delivery: "استلام 2026",
+    price: "12,000,000 ج.م",
+    details: "فيلا مستقلة بمساحة كبيرة، تشمل 4 غرف نوم، 3 حمامات، حديقة، وموقف سيارات."
+  }
+];
+
+// باقي ملفات المشروع جاهزة:
+// pages/index.js (عرض الوحدات)
+// pages/property/[id].js (تفاصيل الوحدة)
+// pages/admin.js (لوحة التحكم مع إضافة وحذف الوحدات)
+// public/images/ (كل الصور)
+// tailwind.config.js و package.json معدة للـ Next.js + Tailwind CSS
